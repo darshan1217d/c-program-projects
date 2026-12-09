@@ -1,0 +1,36 @@
+#include<stdio.h>
+int main()
+{   int a,b,choice,res;
+    printf("enter your number;");
+    scanf("%d %d",&a,&b);
+    printf(" press 1 for add 2 for sub 3 for multiple 4 for divide 5 for remainder 6 for area of the tiangle");
+    scanf("%d",&choice);
+    if(choice==1)
+    { res=a+b;
+        printf("add;%d",res);
+    }
+    else if(choice==2)
+    { res=a-b;
+        printf("diff;%d",res);
+    }
+    else if(choice==3)
+    { res=a*b;
+        printf("multiple;%d",res);
+    }
+    else if(choice==4)
+    { res=a/b;
+         printf("divide;%d",res);
+    }
+    else if(choice==5)
+    { res=a%b;
+         printf("remaider;%d",res);
+    }
+    else if(choice==6)
+    { res=0.5*a*b;
+        printf("area of the triangle%d",res);
+    }
+    else
+    {printf("invalid");
+    }
+    
+}
